@@ -1,0 +1,5 @@
+{
+  "name": "VoteAdmin - Voting Management System",
+  "description": "A comprehensive admin dashboard for managing elections, voters, and results.",
+  "requestFramePermissions": []
+}
